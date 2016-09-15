@@ -2,18 +2,18 @@
 
 ## DigitalOcean Droplet creation with Ubuntu 14.04 512mb 
 
-Required features PhP5, Apache2, MySql5
+Required features PHP5, Apache2, MySql5
 
 Manual to php site:
 https://secure.php.net/manual/en/install.unix.debian.php
 Manual to msqyl site:
 https://help.ubuntu.com/12.04/serverguide/mysql.html
 
-### Command to download PhP5:
+### Command to download PHP5:
 apt-get install php5-common libapache2-mod-php5 php5-cli
 ### Command to install MySql5:
 apt-get install mysql-server
-### Command to install PhP5 and MySql5 connection:
+### Command to install PHP5 and MySql5 connection:
 apt-get install php5-mysql php5-curl
 
 
