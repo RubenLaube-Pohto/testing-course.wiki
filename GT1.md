@@ -1,6 +1,6 @@
 Installation of Testilink
 
-http://188.166.59.192
+http://188.166.59.192/tl
 
 DigitalOcean droplet luonti ubu 14.04 512mb 
 
