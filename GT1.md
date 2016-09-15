@@ -1,22 +1,28 @@
-Installation of Testilink
+# Installation of Testilink on Ubuntu 14.04
 
-http://188.166.59.192/tl
+## DigitalOcean Droplet creation with Ubuntu 14.04 512mb 
 
-DigitalOcean droplet luonti ubu 14.04 512mb 
+Required features PhP5, Apache2, MySql5
 
-php5, apache2, mysql
+Manual to php site:
 https://secure.php.net/manual/en/install.unix.debian.php
+Manual to msqyl site:
 https://help.ubuntu.com/12.04/serverguide/mysql.html
 
+### Command to download PhP5:
 apt-get install php5-common libapache2-mod-php5 php5-cli
+### Command to install MySql5:
+apt-get install mysql-server
+### Command to install PhP5 and MySql5 connection:
 apt-get install php5-mysql php5-curl
 
-apt-get install mysql-server
 
-.15 ei toiminu, -14 toimii, kusi sql lauseet
-epäonnistuneen asennuksen jälkeen siivottiin mysql kantaa
+After installing TestLink 1.9.15 version it did not work and there were errors with Sql -queries.
+1.9.15 version tried to add some tables to MySql database but it didn't work as planned so we had to clean the database. 
+After this we installed 1.9.14 version and it worked as planned.
 
-templates_c, logs, upload_area luonti / oikeudet
+There have to be done some privilege changes to folders templates_c, logs, upload_area. We used "chmod" and "chown" commands.
 
-vaihdettiin testlink oletussalasana
+After successfull install we changed TestLink's default password "admin".
 
+Link to TestLink: http://188.166.59.192/tl
