@@ -9,11 +9,11 @@ https://secure.php.net/manual/en/install.unix.debian.php
 Manual to msqyl site:
 https://help.ubuntu.com/12.04/serverguide/mysql.html
 
-### Command to download PHP5:
+#### Command to download PHP5:
 apt-get install php5-common libapache2-mod-php5 php5-cli
-### Command to install MySql5:
+#### Command to install MySql5:
 apt-get install mysql-server
-### Command to install PHP5 and MySql5 connection:
+#### Command to install PHP5 and MySql5 connection:
 apt-get install php5-mysql php5-curl
 
 
