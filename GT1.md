@@ -17,7 +17,7 @@ apt-get install mysql-server
 #### Command to install PHP5 and MySql5 connection:
 apt-get install php5-mysql php5-curl
 
-
+#### Installation
 After installing TestLink 1.9.15 version it did not work and there were errors with Sql -queries.
 1.9.15 version tried to add some tables to MySql database but it didn't work as planned so we had to clean the database. 
 After this we installed 1.9.14 version and it worked as planned.
@@ -26,4 +26,4 @@ There have to be done some privilege changes to folders templates_c, logs, uploa
 
 After successfull install we changed TestLink's default password "admin".
 
-Link to TestLink: http://188.166.59.192/tl
+Link to TestLink website: http://188.166.59.192/tl
