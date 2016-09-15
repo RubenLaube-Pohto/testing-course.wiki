@@ -1,5 +1,7 @@
 Installation of Testilink
 
+http://188.166.59.192
+
 DigitalOcean droplet luonti ubu 14.04 512mb 
 
 php5, apache2, mysql
