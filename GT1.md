@@ -6,6 +6,7 @@ Required features PHP5, Apache2, MySql5
 
 Manual to php site:
 https://secure.php.net/manual/en/install.unix.debian.php
+
 Manual to msqyl site:
 https://help.ubuntu.com/12.04/serverguide/mysql.html
 
