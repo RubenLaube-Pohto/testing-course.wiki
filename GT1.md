@@ -1,4 +1,4 @@
-# Installation of Testilink on Ubuntu 14.04
+# Installation of TestLink on Ubuntu 14.04
 
 ## DigitalOcean Droplet creation with Ubuntu 14.04 512mb 
 
