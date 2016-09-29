@@ -15,6 +15,19 @@
 
 # 5 x Funktionaaliset testit
 
+- voi rekisteröityä
+- kirjautuminen sisään
+- kirjautuminen ulos
+- sivu x löytyy
+- apuja ja ohjeita sivu löytyy
+
 # Ei-funktionaaliset testit
+
 ## 2 x suorituskyky
+
+- applikaatio kestää navigoida
+- taustajärjestelmä kestää monta käyttäjää
+
 ## 1 x tietoturva
+
+- tiedonsiirto on salattu
