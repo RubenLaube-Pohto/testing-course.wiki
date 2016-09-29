@@ -35,6 +35,8 @@ Some privileges had to be changed in order to allow the Apache server to write d
 
 After successful install TestLink's default password was changed.
 
+To disable a security warning a line `oli ruudulla jotaki` was added to `/var/www/html/tl/config.inc.php`.
+
 ## Problems During the Installation
 
 After installing TestLink 1.9.15 version it did not work and there were errors with SQL-queries. 1.9.15 version tried to add some tables to MySQL database but it didn't work as planned so the database had to be cleaned. After this version 1.9.14 was installed and it worked as planned.
