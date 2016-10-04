@@ -1,5 +1,7 @@
 # Hyväksyntätestit
 
+[Mindmap](https://www.text2mindmap.com/181HAnK#)
+
 ## 1
 
 [Use case kalle](https://github.com/JAMK-IT/IIO123000-testing-course/wiki/Use-Case-esimerkki-Kalle-vailla-yst%C3%A4v%C3%A4%C3%A4)
