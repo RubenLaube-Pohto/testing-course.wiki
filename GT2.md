@@ -21,7 +21,10 @@ In TestLink with admin:
 <userinteraction>0</userinteraction>
 </issuetracker>
 ```
-- You can test the connection after creation with the wrench icon. A light bulb should appear if everything is ok.
+- You can test the connection after creation with the wrench icon. A light bulb should appear if everything is ok
+- Go to `Test Project Management`
+- Open existing project
+- Set issue tracker to `active` and select the just created jira rest. Save.
 - Go to `Execute Tests`
 - Run a test
 - On result page select `Link Existing Issue` under BUG Management
